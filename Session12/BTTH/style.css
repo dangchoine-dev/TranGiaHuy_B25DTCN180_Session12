@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(230, 227, 227);
+}
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(5, 195, 248);
+  color: white;
+  padding: 10px 10px;
+  width: 100%;
+ 
+}
+header input {
+  width: 40%;
+  padding: 8px 0px;
+  border-radius: 20px;
+  border: none;
+  background-color: rgb(148, 221, 242);
+}
+header input::placeholder {
+  color: white;
+}
+header a {
+  text-decoration: none;
+  color: white;
+  margin-right: 20px;
+}
+#body {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  margin-left: 15%;
+  margin-top: 50px;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+#welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  width: 80%;
+}
+#session {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.session-container {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+.session-card {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  height: 50%;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.session-card img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.session-card button {
+  width: 80%;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  margin: auto;
+  margin: 20px;
+}
+.session-info {
+  padding-top: 20px;
+  margin: 0px 30px;
+}
+.another{
+    width: 500px ; 
+}
+.another img{
+    width: 100%;
+}
+.logo-detail {
+  display: none;
+  color: rgb(255, 255, 255);
+}
+@media (max-width: 768px) {
+  header {
+    justify-content: space-between;
+  }
+  header nav {
+    display: none;
+  }
+  .logo-detail {
+    display: inline-block;
+  }
+ 
+  #welcome{
+    display: block;
+    width: 100%;
+    text-align: center;
+    line-height: 30px;
+  }
+  .session-card {
+    width: 100%;
+    height: auto;
+  }
+  .session-card img{
+      width: 100%;
+    height: auto;
+  }
+
+}

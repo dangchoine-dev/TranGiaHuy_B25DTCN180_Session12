@@ -1,0 +1,56 @@
+* {
+    box-sizing: 0;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    background-color: aquamarine;
+    padding: 20px;
+    justify-content: space-around;
+    align-items: center;
+
+}
+header .logo {
+    color: rgb(43, 162, 226);
+    font-size: 30px;
+    font-weight: 900;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px 20px;
+    
+
+}
+nav button {
+    background-color: rgb(231, 136, 19);
+    color: aliceblue;
+    padding: 8px 20px;
+    border-radius: 10px;
+    border: 0;
+    margin-left: 20px;
+}
+
+nav button:hover {
+    cursor: pointer;
+}
+
+@media (max-width: 768px) and (max-width: 1024px) {
+    nav {
+        display: none;
+    }
+    header {
+        justify-content: space-around;
+    }
+    .logo_d {
+        display: inline-block;
+    }
+}
